@@ -29,19 +29,19 @@
         public string? VulnStatus { get; set; }
 
         [JsonPropertyName("descriptions")]
-        public List<Description> Descriptions { get; set; }= new List<Description>();
+        public List<Description> Descriptions { get; set; } = new List<Description>();
 
         [JsonPropertyName("metrics")]
         public Metrics? Metrics { get; set; }
 
         [JsonPropertyName("weaknesses")]
-        public List<Weakness> Weaknesses { get; set; }=new List<Weakness>();
+        public List<Weakness> Weaknesses { get; set; } = new List<Weakness>();
 
         [JsonPropertyName("configurations")]
-        public List<Configuration> Configurations { get; set; }= new List<Configuration>();
+        public List<Configuration> Configurations { get; set; } = new List<Configuration>();
 
         [JsonPropertyName("references")]
-        public List<Reference> References { get; set; }= new List<Reference>();
+        public List<Reference> References { get; set; } = new List<Reference>();
     }
 
 

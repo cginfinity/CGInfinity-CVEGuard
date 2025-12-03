@@ -1,11 +1,5 @@
-﻿using CVEGuard.Library.Contracts;
-using CVEGuard.Model;
+﻿using CVEGuard.Model;
 using Microsoft.EntityFrameworkCore;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace CVEGuard.Library.Contracts
 {

@@ -5,17 +5,18 @@ using Microsoft.EntityFrameworkCore;
 
 namespace CVEGuard
 {
-    public class UnitOfWork: IUnitOfWork
+    public class UnitOfWork : IUnitOfWork
     {
         private readonly CVEGuardDbContext _context;
         private ICVERepository CVERepository { get; }
 
 
         public UnitOfWork(
-            CVEGuardDbContext context, 
+            CVEGuardDbContext context,
             ICVERepository CVERepository
 
-            ) {
+            )
+        {
             _context = context;
             this.CVERepository = CVERepository;
         }
@@ -60,7 +61,7 @@ namespace CVEGuard
 
         public async Task<DateTime> MaxCVEPublishDateAsync()
         {
-            return await _context.Cves.MaxAsync(s=>s.Published);
+            return await _context.Cves.MaxAsync(s => s.Published);
         }
     }
 }

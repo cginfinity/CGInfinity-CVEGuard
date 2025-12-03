@@ -3,7 +3,6 @@ using CVEGuard.Library;
 using CVEGuard.Library.Contracts;
 using CVEGuard.Library.Services;
 using CVEGuard.Model;
-using Microsoft.AspNetCore.Builder;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
