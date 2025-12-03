@@ -1,6 +1,5 @@
 ﻿using CVEGuard.Library.Contracts;
 using CVEGuard.Model;
-using System.Reflection;
 using System.Text;
 
 namespace CVEGuard.Library.Services
@@ -24,7 +23,7 @@ namespace CVEGuard.Library.Services
             // Retrieve CVE descriptions
             var cves = await _uow.CurrentCVEsAsync();
             var cvesMaxDate = await _uow.MaxCVEPublishDateAsync();
-            var descriptions = cves.Where(cve=>cve.VulnStatus!= "Rejected").SelectMany(cve => cve.Descriptions.Select(desc => desc.Value)).ToList();
+            var descriptions = cves.Where(cve => cve.VulnStatus != "Rejected").SelectMany(cve => cve.Descriptions.Select(desc => desc.Value)).ToList();
 
             // Split the descriptions into pages of 10
             var pages = descriptions

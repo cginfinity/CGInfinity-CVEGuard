@@ -39,15 +39,16 @@ namespace CVEGuard
             var scopedService = scope.ServiceProvider.GetRequiredService<ICVELoaderService>();
             var unitOfWork = scope.ServiceProvider.GetRequiredService<IUnitOfWork>();
             var count = await unitOfWork.CountVulnerabilitiesAsync();
-            await scopedService.ExecuteTaskAsync(async (v)=>await Save(v, unitOfWork),count);
+            await scopedService.ExecuteTaskAsync(async (v) => await Save(v, unitOfWork), count);
         }
 
         private async Task Save(IList<Vulnerability> vulnerabilities, IUnitOfWork unitOfWork)
         {
-            foreach (var vulnerability in vulnerabilities) {
-                    await unitOfWork.AddVulnerabilityAsync(vulnerability);
+            foreach (var vulnerability in vulnerabilities)
+            {
+                await unitOfWork.AddVulnerabilityAsync(vulnerability);
             }
             await unitOfWork.CompleteAsync();
-}
+        }
     }
 }

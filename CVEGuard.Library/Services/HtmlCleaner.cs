@@ -1,7 +1,4 @@
-﻿using System;
-using System.Text.RegularExpressions;
-
-public static class HtmlCleaner
+﻿public static class HtmlCleaner
 {
     public static string RemoveBeforeHtmlTag(this string input)
     {

@@ -13,7 +13,7 @@
         public int Id { get; set; }
 
         [JsonPropertyName("cvssMetricV2")]
-        public List<CvssMetricV2> CvssMetricsV2 { get; set; }=new List<CvssMetricV2>();
+        public List<CvssMetricV2> CvssMetricsV2 { get; set; } = new List<CvssMetricV2>();
     }
 
 

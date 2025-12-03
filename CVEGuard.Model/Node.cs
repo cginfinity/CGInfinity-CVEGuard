@@ -22,7 +22,7 @@
         public bool Negate { get; set; }
 
         [JsonPropertyName("cpeMatch")]
-        public List<CpeMatch> CpeMatches { get; set; }=new List<CpeMatch>();
+        public List<CpeMatch> CpeMatches { get; set; } = new List<CpeMatch>();
     }
 
 

@@ -16,7 +16,7 @@
         public Cve? Cve { get; set; }
 
         [JsonPropertyName("nodes")]
-        public List<Node> Nodes { get; set; }=new List<Node>();
+        public List<Node> Nodes { get; set; } = new List<Node>();
     }
 
 
